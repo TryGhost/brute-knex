@@ -53,7 +53,7 @@ jobs:
 
     services:
       mysql:
-        image: mysql:8.4@sha256:dda33f32f0a2dce4cdbf3ffc3ea4db2a99d8f3fa4f22ad41986995f5b9fa46e5
+        image: mysql:8.4@sha256:2eefa37102820b382a2655dd5f0d3c237dc9e7101881cf8606f0552b134676ac
         env:
           MYSQL_DATABASE: brute_knex_test
           MYSQL_ROOT_PASSWORD: root
@@ -98,7 +98,7 @@ jobs:
 
     services:
       postgres:
-        image: postgres:19@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
+        image: postgres:19@sha256:ffa9a6909478743bc0d0ad74a0540bba05b2986730665aa4ad8b092ec0422553
         env:
           POSTGRES_DB: brute_knex_test
           POSTGRES_PASSWORD: postgres
