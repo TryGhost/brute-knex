@@ -11,5 +11,5 @@ minimumReleaseAgeExclude:
   - '@tryghost/root-utils'
 
 overrides:
-  tar: 8.1.8
+  tar: 8.1.12
   underscore: 1.13.8
