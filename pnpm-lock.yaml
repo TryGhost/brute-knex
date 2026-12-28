@@ -183,7 +183,7 @@ settings:
 
 overrides:
   tar: 8.1.8
-  underscore: 1.13.8
+  underscore: 1.13.9
 
 importers:
 
@@ -1617,8 +1617,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  underscore@1.13.8:
-    resolution: {integrity: sha512-DXtD3ZtEQzc7M8m4cXotyHR+FAS18C64asBYY5vqZexfYryNNnDc02W4hKg3rdQuqOYas1jkseX0+nZXjTXnvQ==}
+  underscore@1.13.9:
+    resolution: {integrity: sha512-y2RkMDBH2wfhXRMqposfjiR3ne+4MgNPEjyDYMjIdKwUv3WAjC9GrX+XMcKdZyI/GIGeXxHs530FHjERpQfuRA==}
 
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
@@ -2208,7 +2208,7 @@ snapshots:
     dependencies:
       express: 4.22.3
       long-timeout: 0.1.1
-      underscore: 1.13.8
+      underscore: 1.13.9
 
   express@4.22.3:
     dependencies:
@@ -2893,7 +2893,7 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.1.2
       '@typescript/typescript-win32-x64': 7.1.2
 
-  underscore@1.13.8: {}
+  underscore@1.13.9: {}
 
   undici-types@8.9.0: {}
 
